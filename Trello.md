@@ -1,4 +1,4 @@
-#### Trello:[Remove deprecated branch: 'new'](https://trello.com/c/wxwB0zsl)
+* [Remove deprecated branch: 'new'](https://trello.com/c/wxwB0zsl)
 
 Open git bash and move to the local repo. 
 Execute the commands below:
