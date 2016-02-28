@@ -1,3 +1,4 @@
+***
 * [Remove deprecated branch: 'new'](https://trello.com/c/wxwB0zsl)
 
 Open git bash and move to the local repo. 
@@ -9,3 +10,4 @@ git branch -d new
 # to remove the deprecated branch 'new' remotely
 git push origin :new
 ```
+***
