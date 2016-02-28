@@ -3,10 +3,10 @@
 Open git bash and move to the local repo. 
 Execute the commands below:
 ```ruby
-# to remove the deprecated branch 'new' locally
+# remove it locally
 git branch -d new
 
-# to remove the deprecated branch 'new' remotely
+# remove it remotely
 git push origin :new
 ```
 ***
