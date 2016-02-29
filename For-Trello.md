@@ -52,6 +52,7 @@ namespace MeetU
                       "~/Content/bootstrap.css",
                       "~/Content/site.css,
                       "~/Content/some-new-style.css")); //The only place to modify.
+//                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
         }
     }
 }
