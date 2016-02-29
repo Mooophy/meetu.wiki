@@ -1,4 +1,4 @@
-[Remove deprecated branch: 'new'](https://trello.com/c/wxwB0zsl)
+####[Remove deprecated branch: 'new'](https://trello.com/c/wxwB0zsl)
 ```ruby
 # Open git bash and move to the local repo. 
 # Execute the commands below:
@@ -10,7 +10,7 @@ git branch -d new
 git push origin :new
 ```
 ***
-[Css code refactor](https://trello.com/c/dx6xaHfR)
+####[Css code refactor](https://trello.com/c/dx6xaHfR)
 
 * Option 1: Add new css **code** into the file:`~/Content/Site.css`. 
 Since this file has been bundled, all pages have referenced it already.
