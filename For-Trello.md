@@ -12,11 +12,12 @@ git push origin :new
 ***
 ####[Css code refactor](https://trello.com/c/dx6xaHfR)
 For less:
-* Add new less **files** into the folder:`~/Content/`, no further referencing needed.
+* Add new less **files** into the folder:`~/Content/`. 
+Since all `~/Content/*.less` have been loaded in master page's `<head> </head>`, all pages have referenced them already.No further referencing is needed.
 
 For css:
 * Option 1: Add new css **code** into the file:`~/Content/Site.css`. 
-Since this file has been bundled, all pages have referenced it already.
+Since this file has been rendered in master page, all pages have referenced it already.
 
 * Option 2: To add a page specific css **file**, please add into the folder `~/Content/`. All css codes should be placed here. Afterwards, use the following syntax in a `.cshtml` file to reference it :
 ```csharp
