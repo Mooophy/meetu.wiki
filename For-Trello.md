@@ -12,7 +12,7 @@ git push origin :new
 ***
 ####[Css code refactor](https://trello.com/c/dx6xaHfR)
 For less:
-* Add new less code into the folder:`~/Content/`, no further references needed.
+* Add new less code into the folder:`~/Content/`, no further referencing needed.
 
 For css:
 * Option 1: Add new css **code** into the file:`~/Content/Site.css`. 
